@@ -33,7 +33,7 @@ class Migration(migrations.Migration):
             fields=[
                 ('id', models.BigAutoField(auto_created=True, primary_key=True, serialize=False, verbose_name='ID')),
                 ('store_name', models.CharField(default='Memórias Polaroid', max_length=80, verbose_name='Nome da loja')),
-                ('tagline', models.CharField(default='Presentes personalizados feitos com carinho', max_length=160, verbose_name='Frase de destaque')),
+                ('tagline', models.CharField(default='Presentes personalizados feitos com carinho 💙', max_length=160, verbose_name='Frase de destaque')),
                 ('whatsapp', models.CharField(default='5583999999999', help_text='Ex.: 5583999999999 (55 + DDD + número)', max_length=20, verbose_name='WhatsApp (com DDD, só números)')),
                 ('instagram_url', models.URLField(default='https://instagram.com/memoriasepolaroid', verbose_name='Link do Instagram')),
             ],

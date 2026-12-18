@@ -1,5 +1,9 @@
-Django>=5.0,<6
+Django>=5.0,<5.2
 Pillow
 django-cors-headers
 gunicorn
 whitenoise
+dj-database-url
+psycopg[binary]
+cloudinary
+django-cloudinary-storage

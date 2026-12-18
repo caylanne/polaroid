@@ -35,7 +35,7 @@ class Product(models.Model):
 
 class SiteConfig(models.Model):
     store_name = models.CharField("Nome da loja", max_length=80, default="Memórias Polaroid")
-    tagline = models.CharField("Frase de destaque", max_length=160, default="Presentes personalizados feitos com carinho")
+    tagline = models.CharField("Frase de destaque", max_length=160, default="Presentes personalizados feitos com carinho 💙")
     whatsapp = models.CharField("WhatsApp (com DDD, só números)", max_length=20, default="5583999999999",
                                 help_text="Ex.: 5583999999999 (55 + DDD + número)")
     instagram_url = models.URLField("Link do Instagram", default="https://instagram.com/memoriasepolaroid")
